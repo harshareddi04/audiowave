@@ -1,0 +1,74 @@
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 600px;
+    margin: 0;
+    gap: 15px;
+}
+.cointainer{
+    background-color: black;
+    width: 10px;
+    border-radius: 5px;
+    animation: music 2s ease infinite;
+}
+@keyframes music {
+
+    0%{
+        /* height: 10px; */
+        transform: scaleY(0.2);
+    }
+    50%{
+        /* height: 100px; */
+        transform: scaleY(1);
+    }
+    100%{
+        /* height: 20px; */
+        transform: scaleY(0.2);
+    }
+    
+}
+.cointainer:nth-child(1){
+    height: 20px;
+    animation-delay: 0.1s;
+}
+.cointainer:nth-child(2){
+    height: 30px;
+    animation-delay: 0.2s;
+}
+.cointainer:nth-child(3){
+    height: 40px;
+    animation-delay: 0.3s;
+}
+.cointainer:nth-child(4){
+    height: 60px;
+    animation-delay: 0.4s;
+}
+.cointainer:nth-child(5){
+    height: 80px;
+    animation-delay: 0.5s;
+}
+.cointainer:nth-child(6){
+    height: 100px;
+    animation-delay: 0.6s;
+}
+.cointainer:nth-child(7){
+    height: 80px;
+    animation-delay: 0.7s;
+}
+.cointainer:nth-child(8){
+    height: 60px;
+    animation-delay: 0.8s;
+}
+.cointainer:nth-child(9){
+    height: 40px;
+    animation-delay: 0.9s;
+}
+.cointainer:nth-child(10){
+    height: 30px;
+    animation-delay: 1s;
+}
+.cointainer:nth-child(11){
+    height: 20px;
+    animation-delay: 1.1s;
+}
